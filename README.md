@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="header.svg" width="100%" alt="Everton Mendes — IT Specialist & Senior Software Engineer" />
+  <img src="header.svg" width="100%" alt="Everton Mendes — Senior Software Engineer" />
 </div>
 
 <p align="center">
